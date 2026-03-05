@@ -1,2 +1,2 @@
 # hellow-world
-s
+im sigma and i love gambeling yayayayayay
